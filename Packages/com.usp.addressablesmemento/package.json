@@ -1,0 +1,12 @@
+{
+  "name": "com.usp.addressablesmemento",
+  "displayName": "Addressables Memento",
+  "version": "0.0.1",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.addressables": "2.2.2",
+    "com.usp.comparers": "0.0.1"
+  },
+  "category": "Framework",
+  "type": "library"
+}
